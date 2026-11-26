@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="logo-default" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+	 y="0px" width="35px" height="35px" viewBox="0 0 35 35" enable-background="new 0 0 35 35" xml:space="preserve">
+<font horiz-adv-x="2048">
+<font-face font-family="Leelawadee" units-per-em="2048" underline-position="-178" underline-thickness="119"/>
+<missing-glyph horiz-adv-x="1322" d="M166,0l0,1398l990,0l0,-1398M314,148l694,0l0,1102l-694,0z"/>
+	<glyph unicode="M" horiz-adv-x="1678" d="M1490,0l-167,0l0,962C1323,1000 1324,1043 1327,1092C1329,1140 1332,1192 1337,1247l-4,0C1329,1231 1323,1213 1315,1194C1307,1174 1299,1155 1290,1137C1281,1118 1272,1102 1265,1087C1257,1072 1251,1061 1248,1054l-368,-680l-82,0l-368,678C427,1060 421,1072 413,1087C405,1102 397,1118 388,1137C379,1155 371,1174 364,1193C356,1212 350,1230 346,1247l-4,0C345,1218 347,1180 348,1131C349,1082 350,1025 350,960l0,-960l-162,0l0,1434l210,0l372,-682C786,722 800,694 811,668C822,642 831,619 836,600l6,0C849,620 858,643 869,670C880,697 894,725 911,756l371,678l208,0z"/>
+	<glyph unicode="j" horiz-adv-x="496" d="M330,43C330,-125 296,-254 229,-345C161,-436 64,-482 -62,-482C-109,-482 -154,-471 -198,-450l0,153C-149,-327 -102,-342 -58,-342C91,-342 166,-223 166,16l0,1008l164,0M250,1284C221,1284 196,1294 175,1314C154,1334 144,1359 144,1390C144,1421 154,1446 175,1467C196,1487 221,1497 250,1497C280,1497 306,1487 327,1467C348,1446 358,1421 358,1390C358,1361 348,1336 327,1315C306,1294 280,1284 250,1284z"/>
+</font>
+<g id="symbol_01">
+	<text id="path_01_1_" transform="matrix(1 0 0 1 2 26.958)" fill="#232331" font-family="'Leelawadee'" font-size="30">M</text>
+</g>
+<g id="symbol_02">
+	<text id="path_02_1_" transform="matrix(0.8172 0.5763 -0.5763 0.8172 15.9551 23.3027)" fill="#232331" font-family="'Leelawadee'" font-size="29.9991">j</text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="smily" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="80px" height="80px" viewBox="0.5 50.5 80 80" enable-background="new 0.5 50.5 80 80" xml:space="preserve">
+<circle fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-miterlimit="10" cx="40.5" cy="90.5" r="38"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-miterlimit="10" d="M68.058,90.5
+	c0,15.215-12.343,27.545-27.558,27.545c-15.214,0-27.557-12.33-27.557-27.545"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-miterlimit="10" d="M49.148,80.178
+	c0-4.119,3.344-7.462,7.479-7.462c4.119,0,7.461,3.343,7.461,7.462"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-miterlimit="10" d="M17.23,80.178
+	c0-4.119,3.342-7.462,7.478-7.462c4.119,0,7.461,3.343,7.461,7.462"/>
+</svg>

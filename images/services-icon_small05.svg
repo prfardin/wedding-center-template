@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="80px" height="80px" viewBox="0 0 80 80" enable-background="new 0 0 80 80" xml:space="preserve">
+<g id="pages">
+	<g>
+		<path fill="#82B6B2" d="M54.5,14H35.938c-1.863,0-3.375,1.512-3.375,3.375h18.562v13.5h13.5v27H52.812v3.375h11.812
+			c1.862,0,3.375-1.513,3.375-3.375V27.5L54.5,14z M54.5,27.5v-8.728l8.726,8.728H54.5z M17.375,20.75
+			c-1.863,0-3.375,1.512-3.375,3.375v40.5C14,66.487,15.512,68,17.375,68h28.688c1.862,0,3.375-1.513,3.375-3.375V34.25l-13.5-13.5
+			H17.375z M46.062,64.625H17.375v-40.5h15.188v13.5h13.5V64.625z M35.938,34.25v-8.728l8.726,8.728H35.938z"/>
+	</g>
+</g>
+</svg>
