@@ -1,4 +1,3 @@
-# Wedding Center Ui
+# Wedding Center Template
 
-Free wedding center UI
-
+Free wedding center template - build with UIkit
